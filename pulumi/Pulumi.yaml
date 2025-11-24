@@ -1,0 +1,6 @@
+name: mission-landing-zone
+runtime:
+  name: python
+  options:
+    virtualenv: venv
+description: Mission Landing Zone subscription deployment orchestrated via Pulumi and the Azure Native Python SDK.
